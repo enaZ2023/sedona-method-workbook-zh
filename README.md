@@ -1,5 +1,9 @@
 # 圣多纳释放法课程练习册
 
+**同名书籍《圣多纳释放法》**　[全书 20 章](book/README.md)　·　[第一章](book/01.md)　·　[48 项练习索引](book/practice.md)
+
+书籍按章阅读，以下练习册按课程讲次阅读。两者可[按练习主题对照](book/README.md#pairs)。
+
 **The Sedona Method Course Workbook**　·　海尔·德沃斯金 著　·　简体中文学习译本
 
 [**从第 01 讲开始**](chapters/01.md)　·　[**分讲目录**](#chapters)　·　[**空白练习表**](worksheets.md)　·　[**单文件版**](workbook.md)
