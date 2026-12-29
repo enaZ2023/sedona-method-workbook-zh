@@ -1,6 +1,6 @@
 # 圣多纳释放法课程练习册
 
-**同名书籍《圣多纳释放法》**　[全书 20 章](book/README.md)　·　[第一章](book/01.md)　·　[48 项练习索引](book/practice.md)
+**同名书籍《圣多纳释放法》**　[全书 20 章](book/README.md)　·　[引言](book/intro.md)　·　[第一章](book/01.md)　·　[48 项练习索引](book/practice.md)
 
 书籍按章阅读，以下练习册按课程讲次阅读。两者可[按练习主题对照](book/README.md#pairs)。
 
